@@ -1,6 +1,6 @@
 # Run the downloader locally on the Mac
 
-One command starts a Node.js server on localhost that serves the React and TypeScript interface and runs yt-dlp and FFmpeg on the Mac. GitHub Pages could serve the interface, but running those tools would still require a separate service. The user operates the downloader and can share the finished files.
+One command starts a Node.js server on localhost that serves the Angular and TypeScript interface and runs yt-dlp and FFmpeg on the Mac. Start with the latest stable Angular release. GitHub Pages could serve the interface, but running those tools would still require a separate service. The user operates the downloader and can share the finished files.
 
 The server accepts individual video links, including several submitted together. A video link that includes a playlist ID selects only that video. The server uses the MP4 preset and offers each file to the browser with the video title as its suggested filename so the browser controls where to save it.
 

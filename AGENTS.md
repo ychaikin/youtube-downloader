@@ -5,6 +5,10 @@ human-readable content, including conversational responses, technical
 explanations, documentation, code comments, commit messages, and pull
 request descriptions. Apply it without waiting for the user to ask.
 
+## Frontend coding style
+
+Read and follow the [Angular team's style guide](https://angular.dev/style-guide) when writing or reviewing frontend code.
+
 ## Agent skills
 
 ### Issue tracker
